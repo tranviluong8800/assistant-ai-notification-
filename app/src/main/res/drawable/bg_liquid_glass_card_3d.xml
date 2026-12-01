@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Bóng đổ 3D nhẹ tạo độ nổi -->
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="24dp" />
+            <solid android:color="#2209051E" />
+        </shape>
+    </item>
+    <!-- Mặt kính lỏng gradient + viền sáng 3D -->
+    <item
+        android:bottom="2dp"
+        android:left="1dp"
+        android:right="1dp"
+        android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="23dp" />
+            <gradient
+                android:angle="315"
+                android:endColor="#24FFFFFF"
+                android:startColor="#48FFFFFF"
+                android:type="linear" />
+            <stroke
+                android:width="1.5dp"
+                android:color="@color/glass_stroke_light" />
+        </shape>
+    </item>
+</layer-list>
