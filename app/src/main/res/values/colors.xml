@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tông màu chủ đạo Tím - Xanh tím gradient theo ảnh mẫu -->
+    <color name="purple_bg_top">#3B1D8A</color>
+    <color name="purple_bg_mid">#5E2FD4</color>
+    <color name="purple_bg_bottom">#25389C</color>
+
+    <!-- Bảng màu tùy chọn (Xanh da trời, Xanh dương, Tím 3D, Xanh ngọc, Hồng tím) -->
+    <color name="theme_sky_top">#0E6BA8</color>
+    <color name="theme_sky_bottom">#1CA3EC</color>
+    <color name="theme_blue_top">#102A71</color>
+    <color name="theme_blue_bottom">#1D63DC</color>
+    <color name="theme_emerald_top">#0A5C52</color>
+    <color name="theme_emerald_bottom">#139E88</color>
+    <color name="theme_rose_top">#5D1C6E</color>
+    <color name="theme_rose_bottom">#B82985</color>
+
+    <!-- Hiệu ứng Liquid Glass 3D & Kính mờ -->
+    <color name="glass_surface_3d">#38FFFFFF</color>
+    <color name="glass_surface_dark">#441A1245</color>
+    <color name="glass_stroke_light">#88FFFFFF</color>
+    <color name="glass_stroke_subtle">#44D8C8FF</color>
+    <color name="glass_pill_clear">#26FFFFFF</color>
+    <color name="glass_pill_border">#66FFFFFF</color>
+
+    <!-- Nút bấm, trạng thái & chữ -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#E2D9FF</color>
+    <color name="text_muted">#B8A8EB</color>
+    <color name="accent_cyan">#5CE1FF</color>
+    <color name="accent_violet">#A77BFF</color>
+    <color name="status_active">#34F5A5</color>
+    <color name="status_warning">#FFB84D</color>
+    <color name="status_danger">#FF5C77</color>
+    <color name="mic_core_start">#7C4DFF</color>
+    <color name="mic_core_end">#40C4FF</color>
+</resources>
