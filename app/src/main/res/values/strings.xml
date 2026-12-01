@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Trợ Lý AI &amp; Đọc Thông Báo</string>
+    <string name="qs_tile_label">Trợ Lý AI</string>
+    <string name="accessibility_description">Hỗ trợ nhận diện ngữ cảnh ứng dụng đang mở để trợ lý phản hồi và mở liên kết thông minh.</string>
+
+    <!-- 4 Tab điều hướng -->
+    <string name="tab_assistant">Trợ lý</string>
+    <string name="tab_notifications">Thông báo</string>
+    <string name="tab_history">Lịch sử</string>
+    <string name="tab_settings">Cài đặt</string>
+
+    <!-- 4 Chế độ màn hình chính -->
+    <string name="mode_main">Chính</string>
+    <string name="mode_lock">Khóa máy</string>
+    <string name="mode_driving">Lái xe</string>
+    <string name="mode_background">Chạy nền</string>
+</resources>
