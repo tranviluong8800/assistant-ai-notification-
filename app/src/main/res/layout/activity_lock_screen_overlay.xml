@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/lockOverlayRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_purple_liquid_gradient"
+    android:padding="20dp">
+
+    <!-- Nút thoát giao diện khóa màn hình về màn hình khóa hệ thống -->
+    <TextView
+        android:id="@+id/btnCloseLockOverlay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|end"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/bg_glass_pill_clear"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="8dp"
+        android:text="Đóng"
+        android:textColor="@color/text_primary"
+        android:textSize="13sp"
+        android:textStyle="bold" />
+
+    <!-- Cụm hiển thị trạng thái & micro 3D giữa màn hình khóa -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvLockClock"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="04:00"
+            android:textColor="@color/text_primary"
+            android:textSize="48sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvLockModeBadge"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/bg_status_pill_active"
+            android:paddingHorizontal="14dp"
+            android:paddingVertical="5dp"
+            android:text="Chế độ Khóa máy"
+            android:textColor="@color/status_active"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <!-- Thẻ tóm tắt thông báo / phản hồi mới nhất trên màn hình khóa -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/bg_liquid_glass_card_3d"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvLockPrompt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Đang chờ lệnh giọng nói trên màn hình khóa..."
+                android:textColor="@color/accent_cyan"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvLockLatestMessage"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Chạm micro để hỏi nhanh, đọc thông báo hoặc mở chế độ Lái xe."
+                android:textColor="@color/text_primary"
+                android:textSize="15sp" />
+        </LinearLayout>
+
+        <!-- Nút micro 3D trên màn hình khóa -->
+        <FrameLayout
+            android:id="@+id/btnLockMicOrb"
+            android:layout_width="124dp"
+            android:layout_height="124dp"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/bg_mic_orb_3d"
+            android:clickable="true"
+            android:focusable="true">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/tab_assistant"
+                android:src="@drawable/ic_3d_mic" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvLockMicHint"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Chạm để nói"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp" />
+    </LinearLayout>
+
+    <!-- Thanh thao tác nhanh dưới cùng màn hình khóa -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:layout_marginBottom="12dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/btnLockReadNotif"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_liquid_glass_card_3d"
+            android:gravity="center"
+            android:paddingVertical="12dp"
+            android:text="Đọc thông báo"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnLockOpenApp"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_status_pill_active"
+            android:gravity="center"
+            android:paddingVertical="12dp"
+            android:text="Mở ứng dụng"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+</FrameLayout>
